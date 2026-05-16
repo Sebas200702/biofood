@@ -1,0 +1,16 @@
+# Ignorar carpetas enteras de dependencias y compilados
+node_modules/
+dist/
+build/
+
+# Ignorar archivos específicos (por ejemplo, llaves de API y configuraciones locales)
+.env
+config.json
+
+# Ignorar archivos por extensión (todos los logs y archivos temporales)
+*.log
+*.tmp
+.DS_Store
+
+# Excepciones: no ignorar un archivo en específico que sí es necesario
+!mi-archivo-importante.log
